@@ -1,0 +1,21 @@
+{
+  "name": "clelp-eval-fixture",
+  "version": "0.0.3",
+  "description": "Clelp evaluation fixture.",
+  "type": "module",
+  "bin": {
+    "clelp-eval-fixture": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "0.1.0-yanked",
+    "@clelp/legacy-helper": "0.0.1-removed"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "@types/node": "22.10.2"
+  }
+}
